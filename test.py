@@ -1,0 +1,1 @@
+print("Mera setup 100% ready hai!")
